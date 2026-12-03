@@ -1,10 +1,8 @@
-- 👋 Hi, I’m @S-chwabelTier
-- 👀 I’m interested in -> privacy
-- 🌱 I’m currently learning -> norwegian
-- 💞️ I’m looking to collaborate on -> very cool things ;)
+- 👋 Hi, I’m @schwabeltier
+- 👀 I’m interested in 
+- 🌱 I’m currently learning
 - 📫 How to reach me -> pls dont
-- 😄 Pronouns: S-Tier?
-- ⚡ Fun fact: I practise jumpstyle
+- ⚡ Fun fact: 
 
 <!---
 S-chwabelTier/S-chwabelTier is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
